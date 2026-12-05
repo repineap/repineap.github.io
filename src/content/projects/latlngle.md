@@ -10,8 +10,7 @@ order: 1
 # What is it?
 
 At work we play a set of daily games as part of our daily standup, one of those being [globle](https://globle-game.com/).
-These games are all fun, but they don't give me enough dopamine, so I wanted to make something that scratches
-that itch.
+My geography skills aren't great but I think everyone gets some joy out of discovering a new country, and exploring the world.
 
 That is latlngle. Once a day (00:00 UTC for everyone) you press **Drop** and the server picks one random point on Earth.
 Then you wait and see if you somehow hit the Eiffel Tower.
